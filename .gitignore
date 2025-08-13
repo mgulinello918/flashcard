@@ -1,0 +1,16 @@
+# Node/Vite/TypeScript
+node_modules/
+dist/
+.DS_Store
+*.local
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+
+
